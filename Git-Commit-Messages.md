@@ -8,4 +8,5 @@ fu | formatting update
 pu | path update
 nf | new function
 uf | updated function
+sc | server compatibility
 
