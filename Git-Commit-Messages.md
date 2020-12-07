@@ -9,4 +9,6 @@ pu | path update
 nf | new function
 uf | updated function
 sc | server compatibility
+init | new script initial commit
+
 
