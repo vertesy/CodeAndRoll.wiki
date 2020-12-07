@@ -10,5 +10,9 @@ nf | new function
 uf | updated function
 sc | server compatibility
 init | new script initial commit
+mf | minor fix
+mu | minor update
+wip | work in progress 
+
 
 
